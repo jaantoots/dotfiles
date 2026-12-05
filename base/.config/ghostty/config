@@ -4,4 +4,6 @@ macos-icon = holographic
 
 keybind = global:ctrl+backquote=toggle_quick_terminal
 
+shell-integration-features = ssh-env
+
 theme = dark:Catppuccin Mocha,light:Catppuccin Latte
